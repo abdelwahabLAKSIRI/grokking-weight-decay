@@ -1,0 +1,314 @@
+{
+  "fits": {
+    "95": {
+      "Z97": {
+        "threshold": 0.95,
+        "n_runs": 4,
+        "n_grokked": 1,
+        "n_censored": 2,
+        "n_never_fit": 1,
+        "censored_runs": [
+          {
+            "gamma": 0.3,
+            "seed": 1,
+            "status95": "censored"
+          },
+          {
+            "gamma": 3.0,
+            "seed": 1,
+            "status95": "censored"
+          },
+          {
+            "gamma": 10.0,
+            "seed": 1,
+            "status95": "never_fit"
+          }
+        ],
+        "per_seed": [
+          {
+            "seed": 1,
+            "n_points": 1,
+            "slope": null,
+            "slope_se": null,
+            "intercept": null,
+            "r2": null,
+            "log10C_fixed_slope": 4.456366033129043
+          }
+        ],
+        "slope_mean": null,
+        "slope_sd": null,
+        "slope_ci95": null,
+        "intercept_mean": null,
+        "intercept_sd": null,
+        "intercept_ci95": null,
+        "C_at_gamma1": null,
+        "log10C_fixed_slope_mean": 4.456366033129043,
+        "log10C_fixed_slope_sd": null,
+        "log10C_fixed_slope_ci95": null,
+        "pooled_slope": null,
+        "pooled_slope_se": null,
+        "pooled_r2": null
+      },
+      "D49": {
+        "threshold": 0.95,
+        "n_runs": 4,
+        "n_grokked": 2,
+        "n_censored": 1,
+        "n_never_fit": 1,
+        "censored_runs": [
+          {
+            "gamma": 0.3,
+            "seed": 1,
+            "status95": "censored"
+          },
+          {
+            "gamma": 10.0,
+            "seed": 1,
+            "status95": "never_fit"
+          }
+        ],
+        "per_seed": [
+          {
+            "seed": 1,
+            "n_points": 2,
+            "slope": null,
+            "slope_se": null,
+            "intercept": null,
+            "r2": null,
+            "log10C_fixed_slope": 4.4986877306802535
+          }
+        ],
+        "slope_mean": null,
+        "slope_sd": null,
+        "slope_ci95": null,
+        "intercept_mean": null,
+        "intercept_sd": null,
+        "intercept_ci95": null,
+        "C_at_gamma1": null,
+        "log10C_fixed_slope_mean": 4.4986877306802535,
+        "log10C_fixed_slope_sd": null,
+        "log10C_fixed_slope_ci95": null,
+        "pooled_slope": null,
+        "pooled_slope_se": null,
+        "pooled_r2": null
+      }
+    },
+    "99": {
+      "Z97": {
+        "threshold": 0.99,
+        "n_runs": 4,
+        "n_grokked": 1,
+        "n_censored": 2,
+        "n_never_fit": 1,
+        "censored_runs": [
+          {
+            "gamma": 0.3,
+            "seed": 1,
+            "status99": "censored"
+          },
+          {
+            "gamma": 3.0,
+            "seed": 1,
+            "status99": "censored"
+          },
+          {
+            "gamma": 10.0,
+            "seed": 1,
+            "status99": "never_fit"
+          }
+        ],
+        "per_seed": [
+          {
+            "seed": 1,
+            "n_points": 1,
+            "slope": null,
+            "slope_se": null,
+            "intercept": null,
+            "r2": null,
+            "log10C_fixed_slope": 4.47567118832443
+          }
+        ],
+        "slope_mean": null,
+        "slope_sd": null,
+        "slope_ci95": null,
+        "intercept_mean": null,
+        "intercept_sd": null,
+        "intercept_ci95": null,
+        "C_at_gamma1": null,
+        "log10C_fixed_slope_mean": 4.47567118832443,
+        "log10C_fixed_slope_sd": null,
+        "log10C_fixed_slope_ci95": null,
+        "pooled_slope": null,
+        "pooled_slope_se": null,
+        "pooled_r2": null
+      },
+      "D49": {
+        "threshold": 0.99,
+        "n_runs": 4,
+        "n_grokked": 2,
+        "n_censored": 1,
+        "n_never_fit": 1,
+        "censored_runs": [
+          {
+            "gamma": 0.3,
+            "seed": 1,
+            "status99": "censored"
+          },
+          {
+            "gamma": 10.0,
+            "seed": 1,
+            "status99": "never_fit"
+          }
+        ],
+        "per_seed": [
+          {
+            "seed": 1,
+            "n_points": 2,
+            "slope": null,
+            "slope_se": null,
+            "intercept": null,
+            "r2": null,
+            "log10C_fixed_slope": 4.531166872510273
+          }
+        ],
+        "slope_mean": null,
+        "slope_sd": null,
+        "slope_ci95": null,
+        "intercept_mean": null,
+        "intercept_sd": null,
+        "intercept_ci95": null,
+        "C_at_gamma1": null,
+        "log10C_fixed_slope_mean": 4.531166872510273,
+        "log10C_fixed_slope_sd": null,
+        "log10C_fixed_slope_ci95": null,
+        "pooled_slope": null,
+        "pooled_slope_se": null,
+        "pooled_r2": null
+      }
+    }
+  },
+  "comparison": {
+    "95": [
+      {
+        "reference": "Z97",
+        "other": "D49",
+        "slope_difference": {
+          "diff": null,
+          "ci95": null,
+          "p": null,
+          "df": null
+        },
+        "log10C_difference": {
+          "diff": null,
+          "ci95": null,
+          "p": null,
+          "df": null
+        },
+        "C_ratio": null,
+        "C_ratio_ci95": [
+          null,
+          null
+        ],
+        "log10C_fixed_slope_difference": {
+          "diff": null,
+          "ci95": null,
+          "p": null,
+          "df": null
+        },
+        "C_ratio_fixed_slope": null,
+        "C_ratio_fixed_slope_ci95": [
+          null,
+          null
+        ]
+      }
+    ],
+    "99": [
+      {
+        "reference": "Z97",
+        "other": "D49",
+        "slope_difference": {
+          "diff": null,
+          "ci95": null,
+          "p": null,
+          "df": null
+        },
+        "log10C_difference": {
+          "diff": null,
+          "ci95": null,
+          "p": null,
+          "df": null
+        },
+        "C_ratio": null,
+        "C_ratio_ci95": [
+          null,
+          null
+        ],
+        "log10C_fixed_slope_difference": {
+          "diff": null,
+          "ci95": null,
+          "p": null,
+          "df": null
+        },
+        "C_ratio_fixed_slope": null,
+        "C_ratio_fixed_slope_ci95": [
+          null,
+          null
+        ]
+      }
+    ]
+  },
+  "robustness": {
+    "Z97": {
+      "slope_gamma_le_1": {
+        "mean": null,
+        "sd": null,
+        "ci95": null,
+        "per_seed": []
+      },
+      "slope_gamma_ge_1": {
+        "mean": null,
+        "sd": null,
+        "ci95": null,
+        "per_seed": []
+      },
+      "curvature": {
+        "mean": null,
+        "sd": null,
+        "ci95": null,
+        "per_seed": []
+      },
+      "delay_slope": {
+        "mean": null,
+        "sd": null,
+        "ci95": null,
+        "per_seed": []
+      }
+    },
+    "D49": {
+      "slope_gamma_le_1": {
+        "mean": null,
+        "sd": null,
+        "ci95": null,
+        "per_seed": []
+      },
+      "slope_gamma_ge_1": {
+        "mean": null,
+        "sd": null,
+        "ci95": null,
+        "per_seed": []
+      },
+      "curvature": {
+        "mean": null,
+        "sd": null,
+        "ci95": null,
+        "per_seed": []
+      },
+      "delay_slope": {
+        "mean": null,
+        "sd": null,
+        "ci95": null,
+        "per_seed": []
+      }
+    }
+  }
+}

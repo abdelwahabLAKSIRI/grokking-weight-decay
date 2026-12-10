@@ -1,0 +1,23 @@
+﻿21 runs, 4 workers, device=cpu, torch=2.13.0+cu126
+[   564s] D47 wd0.4642_seed1: 16150 steps, 555s, final test_acc 1.000
+[   778s] D47 wd0.3162_seed1: 23500 steps, 769s, final test_acc 1.000
+[  1069s] D47 wd0.3162_seed2: 30700 steps, 1060s, final test_acc 1.000
+[  1261s] D47 wd0.3162_seed3: 35250 steps, 1253s, final test_acc 1.000
+[  1469s] D47 wd0.4642_seed2: 25350 steps, 905s, final test_acc 1.000
+[  1570s] D47 wd0.6813_seed1: 12150 steps, 501s, final test_acc 1.000
+[  1807s] D47 wd0.4642_seed3: 25150 steps, 1029s, final test_acc 1.000
+[  1876s] D47 wd0.6813_seed2: 15250 steps, 614s, final test_acc 1.000
+[  1899s] D47 wd1_seed1: 8600 steps, 329s, final test_acc 1.000
+[  2015s] D47 wd0.6813_seed3: 15150 steps, 546s, final test_acc 1.000
+[  2077s] D47 wd1.468_seed1: 6400 steps, 178s, final test_acc 1.000
+[  2144s] D47 wd1_seed2: 11600 steps, 337s, final test_acc 1.000
+[  2145s] D47 wd1_seed3: 9600 steps, 270s, final test_acc 1.000
+[  2253s] D47 wd1.468_seed2: 8600 steps, 238s, final test_acc 1.000
+[  2269s] D47 wd2.154_seed1: 4650 steps, 125s, final test_acc 1.000
+[  2283s] D47 wd1.468_seed3: 7500 steps, 206s, final test_acc 1.000
+[  2328s] D47 wd2.154_seed2: 6700 steps, 182s, final test_acc 1.000
+[  2368s] D47 wd3.162_seed1: 3400 steps, 98s, final test_acc 1.000
+[  2416s] D47 wd2.154_seed3: 5250 steps, 163s, final test_acc 1.000
+[  2456s] D47 wd3.162_seed2: 5200 steps, 172s, final test_acc 0.999
+[  2464s] D47 wd3.162_seed3: 3900 steps, 136s, final test_acc 1.000
+all done in 2465s

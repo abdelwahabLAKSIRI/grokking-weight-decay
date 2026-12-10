@@ -1,0 +1,41 @@
+{
+  "steps_run": 40000,
+  "wall_time_s": 1169.6451086997986,
+  "order": 98,
+  "n_train": 2881,
+  "n_test": 6723,
+  "device": "cpu",
+  "group": "D49",
+  "weight_decay": 10.0,
+  "seed": 1,
+  "config": {
+    "description": "Pilot add-on (gamma = 10 at train fraction 0.3), written into the same folder as pilot_frac0.3.json. Not part of the main results.",
+    "groups": [
+      "Z97",
+      "D49"
+    ],
+    "weight_decays": [
+      10.0
+    ],
+    "seeds": [
+      1
+    ],
+    "train_frac": 0.3,
+    "lr": 0.001,
+    "betas": [
+      0.9,
+      0.98
+    ],
+    "eps": 1e-08,
+    "embed_dim": 256,
+    "hidden_dim": 128,
+    "max_steps": 40000,
+    "eval_every": 50,
+    "stop_test_acc": 0.99,
+    "stop_margin": 1.25,
+    "results_dir": "results/pilot/frac0.3"
+  },
+  "torch_version": "2.13.0+cu126",
+  "python_version": "3.13.3",
+  "processor": "Intel64 Family 6 Model 158 Stepping 10, GenuineIntel"
+}

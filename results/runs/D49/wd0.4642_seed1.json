@@ -1,0 +1,49 @@
+{
+  "steps_run": 21700,
+  "wall_time_s": 699.7936794757843,
+  "order": 98,
+  "n_train": 3841,
+  "n_test": 5763,
+  "device": "cpu",
+  "group": "D49",
+  "weight_decay": 0.4642,
+  "seed": 1,
+  "config": {
+    "description": "Main experiment. Z97 (abelian, order 97) vs D49 (non-abelian, order 98). MLP and optimiser of Chughtai et al. (2023); train fraction 0.4 (their S5 value); 7 weight decays log-spaced over one decade, 10^(k/6) for k=-3..3. Experiment 1 (baseline grokking) is the gamma=1 slice of the Z97 sweep.",
+    "groups": [
+      "Z97",
+      "D49"
+    ],
+    "weight_decays": [
+      0.3162,
+      0.4642,
+      0.6813,
+      1.0,
+      1.468,
+      2.154,
+      3.162
+    ],
+    "seeds": [
+      1,
+      2,
+      3
+    ],
+    "train_frac": 0.4,
+    "lr": 0.001,
+    "betas": [
+      0.9,
+      0.98
+    ],
+    "eps": 1e-08,
+    "embed_dim": 256,
+    "hidden_dim": 128,
+    "max_steps": 60000,
+    "eval_every": 50,
+    "stop_test_acc": 0.99,
+    "stop_margin": 1.25,
+    "results_dir": "results/runs"
+  },
+  "torch_version": "2.13.0+cu126",
+  "python_version": "3.13.3",
+  "processor": "Intel64 Family 6 Model 158 Stepping 10, GenuineIntel"
+}

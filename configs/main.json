@@ -1,0 +1,19 @@
+{
+  "description": "Main sweep. Z97 (abelian, order 97) vs D49 (non-abelian, order 98), two abelian controls of order 98: Z98 (cyclic) and Z7xZ14 (not cyclic), and a second dihedral group D47 (order 94). MLP and optimiser from Chughtai et al. (2023), train fraction 0.4, 7 weight decays 10^(k/6) for k=-3..3, 3 seeds. The baseline figure is the gamma=1 slice of the Z97 sweep. Each comparison [ref, other] reports other - ref.",
+  "groups": ["Z97", "D49", "Z98", "Z7xZ14", "D47"],
+  "comparisons": [["Z97", "D49"], ["Z98", "D49"], ["Z97", "Z98"], ["Z7xZ14", "D49"], ["Z98", "Z7xZ14"], ["D47", "D49"], ["Z98", "D47"]],
+  "figure_rows": [["Z97", "D49"], ["Z98", "Z7xZ14", "D49"], ["Z98", "D47", "D49"]],
+  "weight_decays": [0.3162, 0.4642, 0.6813, 1.0, 1.468, 2.154, 3.162],
+  "seeds": [1, 2, 3],
+  "train_frac": 0.4,
+  "lr": 0.001,
+  "betas": [0.9, 0.98],
+  "eps": 1e-08,
+  "embed_dim": 256,
+  "hidden_dim": 128,
+  "max_steps": 60000,
+  "eval_every": 50,
+  "stop_test_acc": 0.99,
+  "stop_margin": 1.25,
+  "results_dir": "results/runs"
+}

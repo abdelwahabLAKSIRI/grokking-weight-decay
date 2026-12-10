@@ -1,0 +1,106 @@
+{
+  "fits": {
+    "95": {
+      "D47": {
+        "threshold": 0.95,
+        "n_runs": 3,
+        "n_grokked": 3,
+        "n_censored": 0,
+        "n_never_fit": 0,
+        "censored_runs": [],
+        "per_seed": [
+          {
+            "seed": 1,
+            "n_points": 3,
+            "slope": -0.8298036427212228,
+            "slope_se": 0.015013917096472939,
+            "intercept": 3.805118315734001,
+            "r2": 0.9996727382851772,
+            "log10C_fixed_slope": 3.8051155265040095
+          }
+        ],
+        "slope_mean": -0.8298036427212228,
+        "slope_sd": null,
+        "slope_ci95": null,
+        "intercept_mean": 3.805118315734001,
+        "intercept_sd": null,
+        "intercept_ci95": null,
+        "C_at_gamma1": 6384.37393305441,
+        "log10C_fixed_slope_mean": 3.8051155265040095,
+        "log10C_fixed_slope_sd": null,
+        "log10C_fixed_slope_ci95": null,
+        "pooled_slope": -0.8298036427212228,
+        "pooled_slope_se": 0.015013917096472939,
+        "pooled_r2": 0.9996727382851772
+      }
+    },
+    "99": {
+      "D47": {
+        "threshold": 0.99,
+        "n_runs": 3,
+        "n_grokked": 3,
+        "n_censored": 0,
+        "n_never_fit": 0,
+        "censored_runs": [],
+        "per_seed": [
+          {
+            "seed": 1,
+            "n_points": 3,
+            "slope": -0.8137361740350036,
+            "slope_se": 0.006384060853221686,
+            "intercept": 3.8381473328620954,
+            "r2": 0.9999384539676305,
+            "log10C_fixed_slope": 3.8381442803135104
+          }
+        ],
+        "slope_mean": -0.8137361740350036,
+        "slope_sd": null,
+        "slope_ci95": null,
+        "intercept_mean": 3.8381473328620954,
+        "intercept_sd": null,
+        "intercept_ci95": null,
+        "C_at_gamma1": 6888.859588247939,
+        "log10C_fixed_slope_mean": 3.8381442803135104,
+        "log10C_fixed_slope_sd": null,
+        "log10C_fixed_slope_ci95": null,
+        "pooled_slope": -0.8137361740350036,
+        "pooled_slope_se": 0.006384060853221686,
+        "pooled_r2": 0.9999384539676305
+      }
+    }
+  },
+  "comparison": {
+    "95": [],
+    "99": []
+  },
+  "robustness": {
+    "D47": {
+      "slope_gamma_le_1": {
+        "mean": null,
+        "sd": null,
+        "ci95": null,
+        "per_seed": []
+      },
+      "slope_gamma_ge_1": {
+        "mean": null,
+        "sd": null,
+        "ci95": null,
+        "per_seed": []
+      },
+      "curvature": {
+        "mean": null,
+        "sd": null,
+        "ci95": null,
+        "per_seed": []
+      },
+      "delay_slope": {
+        "mean": -0.8870386006165097,
+        "sd": null,
+        "ci95": null,
+        "per_seed": [
+          -0.8870386006165097
+        ]
+      }
+    }
+  }
+}

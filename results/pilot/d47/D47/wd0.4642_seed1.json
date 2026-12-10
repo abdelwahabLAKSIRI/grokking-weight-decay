@@ -1,0 +1,42 @@
+{
+  "steps_run": 16150,
+  "wall_time_s": 559.2315592765808,
+  "order": 94,
+  "n_train": 3534,
+  "n_test": 5302,
+  "device": "cpu",
+  "group": "D47",
+  "weight_decay": 0.4642,
+  "seed": 1,
+  "config": {
+    "description": "Pilot: D47 (order 94, n prime), 1 seed, 3 weight decays. Replaced by the full D47 sweep in main.json, which reproduces these 3 runs exactly. Kept because this single seed gave the wrong impression (see the README).",
+    "groups": [
+      "D47"
+    ],
+    "weight_decays": [
+      0.4642,
+      1.0,
+      2.154
+    ],
+    "seeds": [
+      1
+    ],
+    "train_frac": 0.4,
+    "lr": 0.001,
+    "betas": [
+      0.9,
+      0.98
+    ],
+    "eps": 1e-08,
+    "embed_dim": 256,
+    "hidden_dim": 128,
+    "max_steps": 60000,
+    "eval_every": 50,
+    "stop_test_acc": 0.99,
+    "stop_margin": 1.25,
+    "results_dir": "results/pilot/d47"
+  },
+  "torch_version": "2.13.0+cu126",
+  "python_version": "3.13.3",
+  "processor": "Intel64 Family 6 Model 158 Stepping 10, GenuineIntel"
+}

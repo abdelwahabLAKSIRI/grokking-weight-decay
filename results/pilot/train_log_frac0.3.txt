@@ -1,0 +1,8 @@
+﻿6 runs, 4 workers, device=cpu, torch=2.13.0+cu126
+[  1130s] D49 wd1_seed1: 30250 steps, 1114s, final test_acc 1.000
+[  1305s] Z97 wd1_seed1: 37400 steps, 1289s, final test_acc 1.000
+[  1387s] Z97 wd0.3_seed1: 40000 steps, 1371s, final test_acc 0.003
+[  1395s] D49 wd0.3_seed1: 40000 steps, 1379s, final test_acc 0.051
+[  1806s] D49 wd3_seed1: 19900 steps, 501s, final test_acc 1.000
+[  2078s] Z97 wd3_seed1: 40000 steps, 949s, final test_acc 0.022
+all done in 2079s

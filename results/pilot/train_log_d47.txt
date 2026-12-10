@@ -1,0 +1,5 @@
+﻿3 runs, 3 workers, device=cpu, torch=2.13.0+cu126
+[   218s] D47 wd2.154_seed1: 4650 steps, 199s, final test_acc 1.000
+[   366s] D47 wd1_seed1: 8600 steps, 347s, final test_acc 1.000
+[   579s] D47 wd0.4642_seed1: 16150 steps, 559s, final test_acc 1.000
+all done in 580s

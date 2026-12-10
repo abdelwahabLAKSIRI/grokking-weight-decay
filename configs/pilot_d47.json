@@ -1,0 +1,17 @@
+{
+  "description": "Pilot: D47 (order 94, n prime), 1 seed, 3 weight decays. Replaced by the full D47 sweep in main.json, which reproduces these 3 runs exactly. Kept because this single seed gave the wrong impression (see the README).",
+  "groups": ["D47"],
+  "weight_decays": [0.4642, 1.0, 2.154],
+  "seeds": [1],
+  "train_frac": 0.4,
+  "lr": 0.001,
+  "betas": [0.9, 0.98],
+  "eps": 1e-08,
+  "embed_dim": 256,
+  "hidden_dim": 128,
+  "max_steps": 60000,
+  "eval_every": 50,
+  "stop_test_acc": 0.99,
+  "stop_margin": 1.25,
+  "results_dir": "results/pilot/d47"
+}

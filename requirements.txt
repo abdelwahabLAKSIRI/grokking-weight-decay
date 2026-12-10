@@ -1,0 +1,8 @@
+# Tested with: Python 3.13.3, torch 2.13.0, numpy 2.4.6, pandas 2.3.3, scipy 1.15.2,
+# matplotlib 3.11.2, pytest 8.4.1 (Windows 11, Intel i5-8300H, CPU only).
+torch>=2.1
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+matplotlib>=3.7
+pytest>=7

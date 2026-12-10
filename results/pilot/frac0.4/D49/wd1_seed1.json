@@ -1,0 +1,43 @@
+{
+  "steps_run": 11400,
+  "wall_time_s": 569.6400718688965,
+  "order": 98,
+  "n_train": 3841,
+  "n_test": 5763,
+  "device": "cpu",
+  "group": "D49",
+  "weight_decay": 1.0,
+  "seed": 1,
+  "config": {
+    "description": "Pilot used only to choose the train fraction, weight-decay grid and step budget. Not part of the main results.",
+    "groups": [
+      "Z97",
+      "D49"
+    ],
+    "weight_decays": [
+      1.0,
+      3.0,
+      10.0
+    ],
+    "seeds": [
+      1
+    ],
+    "train_frac": 0.4,
+    "lr": 0.001,
+    "betas": [
+      0.9,
+      0.98
+    ],
+    "eps": 1e-08,
+    "embed_dim": 256,
+    "hidden_dim": 128,
+    "max_steps": 30000,
+    "eval_every": 50,
+    "stop_test_acc": 0.99,
+    "stop_margin": 1.25,
+    "results_dir": "results/pilot/frac0.4"
+  },
+  "torch_version": "2.13.0+cu126",
+  "python_version": "3.13.3",
+  "processor": "Intel64 Family 6 Model 158 Stepping 10, GenuineIntel"
+}

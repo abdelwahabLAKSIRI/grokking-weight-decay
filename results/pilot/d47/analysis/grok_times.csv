@@ -1,0 +1,4 @@
+group,order,gamma,seed,n_train,wall_time_s,t_train,t_grok95,status95,t_grok99,status99,t_test10,steps_run,reached_max_steps,final_test_acc,max_weight_norm,final_weight_norm
+D47,94,0.4642,1,3534,559.2,250,12150,grokked,12900,grokked,6650,16150,False,1.0,120.896,73.6611
+D47,94,1.0,1,3534,346.9,300,6300,grokked,6850,grokked,3100,8600,False,1.0,112.251,72.9299
+D47,94,2.154,1,3534,198.7,350,3400,grokked,3700,grokked,1700,4650,False,1.0,97.0702,73.8059

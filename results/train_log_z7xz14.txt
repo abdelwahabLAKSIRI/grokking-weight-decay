@@ -1,0 +1,23 @@
+﻿21 runs, 4 workers, device=cpu, torch=2.13.0+cu126
+[   880s] Z7xZ14 wd0.4642_seed1: 19850 steps, 870s, final test_acc 1.000
+[   965s] Z7xZ14 wd0.3162_seed3: 21650 steps, 956s, final test_acc 1.000
+[  1078s] Z7xZ14 wd0.3162_seed1: 25150 steps, 1069s, final test_acc 1.000
+[  1340s] Z7xZ14 wd0.3162_seed2: 32500 steps, 1331s, final test_acc 0.992
+[  1580s] Z7xZ14 wd0.4642_seed2: 18100 steps, 700s, final test_acc 1.000
+[  1605s] Z7xZ14 wd0.4642_seed3: 16350 steps, 639s, final test_acc 1.000
+[  1633s] Z7xZ14 wd0.6813_seed1: 13500 steps, 555s, final test_acc 1.000
+[  1943s] Z7xZ14 wd0.6813_seed2: 13000 steps, 602s, final test_acc 1.000
+[  2038s] Z7xZ14 wd1_seed1: 9400 steps, 434s, final test_acc 1.000
+[  2073s] Z7xZ14 wd1_seed2: 9450 steps, 440s, final test_acc 1.000
+[  2109s] Z7xZ14 wd0.6813_seed3: 11450 steps, 529s, final test_acc 1.000
+[  2325s] Z7xZ14 wd1_seed3: 8250 steps, 383s, final test_acc 1.000
+[  2392s] Z7xZ14 wd1.468_seed3: 6150 steps, 282s, final test_acc 1.000
+[  2403s] Z7xZ14 wd1.468_seed1: 7850 steps, 364s, final test_acc 1.000
+[  2420s] Z7xZ14 wd1.468_seed2: 7450 steps, 347s, final test_acc 1.000
+[  2546s] Z7xZ14 wd2.154_seed1: 4750 steps, 220s, final test_acc 1.000
+[  2654s] Z7xZ14 wd2.154_seed2: 5650 steps, 262s, final test_acc 1.000
+[  2680s] Z7xZ14 wd3.162_seed1: 5650 steps, 261s, final test_acc 0.999
+[  2685s] Z7xZ14 wd2.154_seed3: 6100 steps, 282s, final test_acc 1.000
+[  2706s] Z7xZ14 wd3.162_seed2: 3500 steps, 160s, final test_acc 1.000
+[  2816s] Z7xZ14 wd3.162_seed3: 4750 steps, 162s, final test_acc 1.000
+all done in 2817s

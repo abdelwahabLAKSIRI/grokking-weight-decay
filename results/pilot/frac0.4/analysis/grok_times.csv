@@ -1,0 +1,7 @@
+group,order,gamma,seed,n_train,wall_time_s,t_train,t_grok95,status95,t_grok99,status99,t_test10,steps_run,reached_max_steps,final_test_acc,max_weight_norm,final_weight_norm
+D49,98,1.0,1,3841,569.6,300.0,7900.0,grokked,9100.0,grokked,2450,11400,False,0.999826,112.739,76.3757
+D49,98,3.0,1,3841,170.3,400.0,2050.0,grokked,2450.0,grokked,1000,3100,False,0.999653,83.5167,80.4356
+D49,98,10.0,1,3841,760.6,,,never_fit,,never_fit,6500,30000,True,0.411071,35.0165,34.5398
+Z97,97,1.0,1,3763,504.7,300.0,7400.0,grokked,7900.0,grokked,3850,9900,False,1.0,116.472,74.6648
+Z97,97,3.0,1,3763,287.6,400.0,3650.0,grokked,4100.0,grokked,1750,5150,False,0.999823,89.3632,79.8282
+Z97,97,10.0,1,3763,841.5,,,never_fit,,never_fit,12450,30000,True,0.398158,34.8236,34.1825

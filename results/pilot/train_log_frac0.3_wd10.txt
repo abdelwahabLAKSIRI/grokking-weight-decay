@@ -1,0 +1,6 @@
+2 runs, 2 workers, device=cpu, torch=2.13.0+cu126
+[  1182s] D49 wd10_seed1: 40000 steps, 1170s, final test_acc 0.000
+[  1184s] Z97 wd10_seed1: 40000 steps, 1172s, final test_acc 0.000
+all done in 1185s
+
+[exited with code 0]

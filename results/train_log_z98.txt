@@ -1,0 +1,23 @@
+﻿21 runs, 4 workers, device=cpu, torch=2.13.0+cu126
+[   761s] Z98 wd0.4642_seed1: 23600 steps, 752s, final test_acc 1.000
+[  1011s] Z98 wd0.3162_seed3: 30950 steps, 1003s, final test_acc 1.000
+[  1087s] Z98 wd0.3162_seed2: 33150 steps, 1078s, final test_acc 1.000
+[  1106s] Z98 wd0.3162_seed1: 33600 steps, 1098s, final test_acc 1.000
+[  1438s] Z98 wd0.4642_seed2: 22200 steps, 678s, final test_acc 1.000
+[  1582s] Z98 wd0.6813_seed1: 16100 steps, 496s, final test_acc 1.000
+[  1632s] Z98 wd0.6813_seed2: 16850 steps, 525s, final test_acc 1.000
+[  1674s] Z98 wd0.4642_seed3: 20450 steps, 663s, final test_acc 1.000
+[  1902s] Z98 wd0.6813_seed3: 14900 steps, 463s, final test_acc 1.000
+[  1947s] Z98 wd1_seed1: 11750 steps, 365s, final test_acc 1.000
+[  1974s] Z98 wd1_seed2: 10950 steps, 342s, final test_acc 1.000
+[  2041s] Z98 wd1_seed3: 11650 steps, 367s, final test_acc 1.000
+[  2156s] Z98 wd1.468_seed1: 8200 steps, 255s, final test_acc 1.000
+[  2205s] Z98 wd1.468_seed3: 7450 steps, 231s, final test_acc 1.000
+[  2210s] Z98 wd1.468_seed2: 8450 steps, 262s, final test_acc 1.000
+[  2274s] Z98 wd2.154_seed1: 7400 steps, 233s, final test_acc 0.999
+[  2372s] Z98 wd3.162_seed1: 5250 steps, 162s, final test_acc 0.999
+[  2407s] Z98 wd2.154_seed2: 8100 steps, 250s, final test_acc 1.000
+[  2408s] Z98 wd2.154_seed3: 6500 steps, 203s, final test_acc 1.000
+[  2455s] Z98 wd3.162_seed2: 6700 steps, 181s, final test_acc 0.999
+[  2478s] Z98 wd3.162_seed3: 5250 steps, 107s, final test_acc 1.000
+all done in 2479s
